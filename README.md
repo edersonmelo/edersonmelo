@@ -1,67 +1,61 @@
 # Ederson Melo
 
-**AI Engineer • AI Solution Architecture • AI Engineering • Machine Learning • Data Science**
+**AI & Data Science Leader · Builder of AI systems, agents and developer tools**
 
-I build AI systems, experiment with emerging technologies, and explore new ways of working with software and intelligence.
+20+ years building software, data and cloud systems. I've built AI teams from scratch, led AI transformation for 2,000+ people, and put AI agents and automations into production — saving 5,200+ hours per year in each business area. I've also shipped computer vision and edge AI to the real world.
 
-I have 20+ years of experience across Software Engineering, Data, Cloud, Architecture, and Technology Leadership, and currently work at the intersection of **AI Engineering, Data Science, and technical leadership**.
+I still write the code. When the tools I need don't exist, I build them.
 
-My work is driven by a simple idea:
-
-> Technology becomes more powerful when people understand it, experiment with it, and gain autonomy through it.
-
-## What I work with
-
-- 🤖 AI Engineering & Generative AI
-- 🧠 Machine Learning & Data Science
-- 🏗️ AI Solution Architecture
-- 💻 Software Engineering
-- ☁️ Cloud & Data Architecture
-- 🧪 AI experimentation & prototyping
-- 🎓 AI Education & Literacy
-
-## What you'll find here
-
-This GitHub is my technical laboratory.
-
-I use it to build, experiment, learn, and share:
-
-- AI applications and agents
-- Machine Learning experiments
-- Developer tools
-- iOS & macOS applications
-- APIs and backend systems
-- AI-assisted software engineering
-- Open-source experiments
-- Proofs of concept with emerging technologies
-
-Some repositories are production-oriented. Others are experiments.
-
-Both are part of how I learn.
-
-## Background
-
-- 20+ years in Software, Data, Cloud, and Architecture
-- AI & Data Science leadership
-- IBM Data Science Professional Certification
-- IBM AI Engineering Professional Certification
-- 4 Oracle certifications
-- DevOps Certification
-- GitHub Foundations
-- Master's degree in Education — in progress
-
-I also create educational content about **AI, technology, careers, and the future of work**.
-
-## Let's connect
-
-- [LinkedIn](https://www.linkedin.com/in/edersonmelo/)
-- [YouTube](https://www.youtube.com/edersonmelo)
-- [Website](https://edersonmelo.com)
+I believe the next frontier of software engineering is systems where AI is a core part of the architecture — not an add-on.
 
 ---
 
-### Philosophy
+## How I work
 
-**Learn. Build. Experiment. Share.**
+- **Build first, then talk.** Prototypes beat presentations. I'd rather show a working system than a slide deck.
+- **Leaders ship.** Leading AI teams and writing production code are not separate jobs.
+- **Own the tools.** I build my own agents, IDE and workflows to understand AI from the inside, not from the outside.
+- **Safe by design.** Agents need boundaries. Security and control come before autonomy.
 
-I believe the next phase of technology will not be defined only by more powerful models, but by people who can connect **intelligence, engineering, purpose, and execution.**
+## Qubry — personal initiative
+
+An ecosystem for building software with AI, including an agent-first IDE designed with security in mind. It started as a way to replace the tools I was using — and became my lab for how software will be built next.
+
+*Private, in active development.*
+
+## Open source
+
+- **[Space](https://github.com/edersonmelo/space)** — A controlled environment template for AI agents working safely on code repositories.
+- **Obsidian plugins** — Animated graph and activity heatmap visualizations for knowledge vaults.
+
+## Where I'm looking next
+
+What I'm studying and exploring beyond today's AI:
+
+- **On-device AI** — local models running privately on personal hardware, without depending on the cloud.
+- **Physical AI** — intelligence leaving the screen: robots, sensors and edge devices acting in the real world.
+- **Quantum computing** — the next computing paradigm, and what it changes for AI.
+- **Cryptography** — trust and security in a post-quantum world.
+- **Philosophy** — what these systems mean for people, work and decision-making.
+
+## Stack
+
+| Area | Technologies |
+|---|---|
+| AI | LLMs, AI agents, RAG, LangChain, LangGraph, MCP, computer vision, machine learning, MLOps |
+| Languages | Java (12+ yrs), Python (8+), Swift (8+), TypeScript (6+), React (5+) |
+| Cloud & Data | Databricks, AWS, Azure, GCP, Oracle Cloud, Alibaba Cloud, DigitalOcean, PostgreSQL |
+| Engineering | Microservices, BFF & API Gateway, CI/CD, DevSecOps (SAST/DAST), legacy modernization |
+
+## Credentials
+
+- IBM AI Engineering Professional Certificate
+- IBM Data Science Professional Certificate
+- Lean Six Sigma Black Belt
+- Future Thinking — Institute for the Future
+- 4 Oracle certifications · DevOps · GitHub Foundations
+- Master's degree in Education — in progress
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/edersonmelo/) · [Website](https://edersonmelo.com/) · [Substack](https://edersonmelo.substack.com) · [YouTube](https://www.youtube.com/edersonmelo)
