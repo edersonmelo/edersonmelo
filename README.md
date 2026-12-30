@@ -4,7 +4,7 @@
 
 20+ years building software, data and cloud systems, and I still write the code. When the tools I need don't exist, I build them.
 
-I'm the founder of:
+In my spare time, I build personal projects:
 
 - [**Qubry**](https://qubry.dev): security and governance for AI agents.
 - [**edgo**](https://edgo.app.br): an independent studio of mobile apps and games.
